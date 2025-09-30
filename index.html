@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/output.css">
+    <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+   
+    <style>
+        .perspective {
+          perspective: 1000px;
+        }
+    
+        .transform-style-preserve-3d {
+          transform-style: preserve-3d;
+        }
+    
+        .backface-hidden {
+          backface-visibility: hidden;
+        }
+    
+        .rotate-y-180 {
+          transform: rotateY(180deg);
+        }
+    
+        .hover\:rotate-y-180:hover {
+          transform: rotateY(180deg);
+        }
+      </style>
+      <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body class="bg-slate-800">
+   <!-- Início do header -->
+<header class="w-full h-[100px] bg-opacity-30 flex justify-center">
+  <div class="w-full max-w-[1200px] h-full flex items-center justify-between px-6">
+    
+    <!-- Logo -->
+    <img src="assets/logo3.png" alt="logo-header" class="w-32 h-32 hover:scale-110 duration-200" />
+
+    <!-- Navegação -->
+    <nav class="hidden md:flex">
+      <ul class="flex space-x-8 text-white text-xl font-medium">
+        <li><a href="#sobre" class="hover:underline">Sobre</a></li>
+        <li><a href="#areadeatuacao" class="hover:underline">Área de atuação</a></li>
+        <li><a href="#profissionais" class="hover:underline">Profissionais</a></li>
+        <li><a href="#faleconosco" class="hover:underline">Fale conosco</a></li>
+      </ul>
+    </nav>
+
+    <!-- Menu Hamburger para telas menores -->
+    <div class="md:hidden flex items-center">
+      <button id="hamburger" class="text-white text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Redes sociais -->
+    <div class="flex items-center space-x-4 text-white text-2xl">
+      <a href="https://wa.me/5548998261787?text=%22Ol%C3%A1%2C%20Dr.%20Matheus%20Vieira.%20Encontrei%20seu%20contato%20pelo%20site%20e%20preciso%20de%20orienta%C3%A7%C3%A3o%20jur%C3%ADdica.%20Podemos%20conversar%3F%22" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://www.instagram.com/matheusvieira.adv?..." target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+    </div>
+    
+  </div>
+
+  <!-- Menu Responsivo (Hamburger) -->
+  <div id="mobile-menu" class="md:hidden hidden bg-gray-800 text-white text-center p-4 space-y-4">
+    <ul>
+      <li><a href="#sobre" class="hover:underline">Sobre</a></li>
+      <li><a href="#areadeatuacao" class="hover:underline">Área de atuação</a></li>
+      <li><a href="#profissionais" class="hover:underline">Profissionais</a></li>
+      <li><a href="#faleconosco" class="hover:underline">Fale conosco</a></li>
+    </ul>
+  </div>
+</header>
+
+<script>
+  // Script para controlar a abertura e fechamento do menu em telas pequenas
+  const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+    <!--Fim header-->
+
+
+<!-- Início da Home Page -->
+<div id="hero-section"
+     class="w-full h-[920px] bg-no-repeat bg-cover bg-center"
+     style="background-image: url('./assets/Becker_Vieira_Logo_Adjusted_1920x1080_Final.png'); position: relative;">
+
+  <!-- Camada escura -->
+  <div class="w-full h-full bg-black bg-opacity-20 flex justify-center items-end pb-28">
+    
+    <!-- Div com texto e botão alinhado à direita -->
+    <div class="flex flex-col items-center space-y-6 text-center w-full pr-8">
+      <h3 class="text-lg md:text-xl italic font-medium text-white">
+        Atendimento presencial e online em todo o Brasil
+      </h3>
+      
+      <!-- Botão alinhado à direita -->
+      <div class="w-full">  <!-- Adicionado flex e justify-end para mover o botão para a direita -->
+        <button onclick="window.open('https://wa.me/5548998261787?text=Ol%C3%A1%2C%20Dr.%20Matheus.%20Encontrei%20seu%20site%20e%20me%20interessei%20pelos%20servi%C3%A7os%20jur%C3%ADdicos.%20Poderia%20me%20ajudar%20com%20uma%20orienta%C3%A7%C3%A3o%3F%0A%0A')"
+                class="bg-green-600 hover:bg-green-700 text-white font-semibold py-4 px-8 rounded inline-flex items-center space-x-2 text-sm md:text-base">
+          <i class="fab fa-whatsapp"></i>
+          <span>Entre em contato agora</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Fim da Home Page -->
+  
+  <!-- Início tela sobre -->
+<div id="sobre" class="flex flex-col md:flex-row items-center justify-center space-y-8 md:space-y-0 md:space-x-20 p-8 md:p-36 bg-slate-800 rounded-lg">
+  <!-- Texto: H1 + Parágrafo -->
+  <div class="max-w-xl text-white space-y-6 md:space-y-14">
+    <h1 class="text-3xl md:text-4xl font-semibold">Sobre a Becker&Vieira Advogados</h1>
+    <p class="text-base md:text-lg">
+      Fundado em 2025 pelos advogados Matheus Vieira e Roberta Becker, 
+      o escritório Becker & Vieira nasceu com a missão de transformar desafios jurídicos em soluções concretas, com ética, 
+      disciplina e atendimento verdadeiramente humanizado.
+      Atuamos com excelência nas áreas de Direito Criminal, Civil, Contratual, Imobiliário, Tributário e do Consumidor, 
+      sempre com foco na prevenção e resolução eficiente dos problemas que afetam a vida de nossos clientes.
+      Nossa essência está no cuidado com cada detalhe e no compromisso genuíno de ajudar. Mais do que advogados, 
+      somos parceiros de confiança na construção de soluções jurídicas sólidas e personalizadas.
+      Acreditamos que cada caso carrega histórias, sentimentos e expectativas únicas. Por isso, 
+      oferecemos uma escuta atenta, presença ativa e estratégias pensadas sob medida, 
+      com sensibilidade e técnica. O acolhimento é o ponto de partida; a confiança, 
+      o caminho. Nossa maior realização é ver o alívio e a segurança no olhar de quem nos procura, 
+      certos de que estão amparados por uma equipe comprometida com resultados e respeito.
+    </p>
+  </div>
+
+  <!-- Imagem -->
+  <img src="/assets/logo4.png" alt="logo-sobre" class="w-full md:w-[600px] h-auto md:h-[600px]">
+</div>
+<!-- Fim tela sobre -->
+
+    <!--inicio area de atuação-->
+  
+<!-- Container principal com imagem de fundo -->
+<div class="relative" id="areadeatuacao">
+
+  <!-- Imagem de fundo com opacidade -->
+  <div class="absolute inset-0 bg-home4 bg-cover bg-center opacity-60"></div>
+
+  <!-- Conteúdo sobreposto -->
+  <div class="relative z-10 p-10 text-center max-w-7xl mx-auto">
+
+    <!-- Título -->
+    <h1 class="text-white text-5xl mb-6 font-semibold">Área de atuação</h1>
+
+    <!-- Texto de abertura -->
+    <p class="text-white text-2xl mb-10">
+      Na Becker&Vieira Advogados, a atuação é guiada por excelência técnica, estratégia personalizada e profundo conhecimento jurídico.
+      A firma é especialista em cinco áreas fundamentais do Direito, oferecendo soluções completas e eficazes para seus clientes:
+    </p>
+
+    <!-- Seção de Cards -->
+    <section class="space-y-20 text-white">
+
+      <div class="flex flex-wrap justify-center gap-10">
+
+        <!-- CARD 1 -->
+        <div class="w-80 h-96 perspective">
+          <div class="relative w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180">
+            <!-- Frente -->
+            <div class="absolute w-full h-full backface-hidden rounded-lg overflow-hidden shadow-lg bg-cover bg-center"
+                 style="background-image: url('/assets/bg-penal.jpeg');">
+              <div class="absolute bottom-0 w-full bg-black bg-opacity-70 text-white text-center p-4">
+                <h2 class="text-2xl font-bold opacity-70">Direito Penal</h2>
+              </div>
+            </div>
+            <!-- Verso -->
+            <div class="absolute w-full h-full bg-slate-950 bg-opacity-60 backface-hidden rotate-y-180 rounded-lg flex items-center justify-center p-6 text-white text-sm text-left overflow-auto">
+              <p>
+                - Defesa em inquéritos policiais<br>
+                - Acompanhamento de audiências de custódia<br>
+                - Pedido de liberdade provisória<br>
+                - Impetração de habeas corpus<br>
+                - Defesa em ações penais<br>
+                - Defesa em crimes de tráfico de drogas<br>
+                - Defesa em crimes de roubo e furto<br>
+                - Acompanhamento de flagrantes<br>
+                - Atendimento a familiares de presos<br>
+                - Pedido de internação involuntária<br>
+                - Atendimento estratégico e humanizado<br>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="w-80 h-96 perspective">
+          <div class="relative w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180">
+            <div class="absolute w-full h-full backface-hidden rounded-lg overflow-hidden shadow-lg bg-cover bg-center"
+                 style="background-image: url('/assets/bg-familia.jpg');">
+              <div class="absolute bottom-0 w-full bg-black bg-opacity-70 text-white text-center p-4">
+                <h2 class="text-2xl font-bold opacity-70">Direito de Família</h2>
+              </div>
+            </div>
+            <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-950 opacity-70 rounded-lg flex items-center justify-center p-6 text-white text-sm text-left overflow-auto">
+              <p>
+                - Divórcio: consensual ou litigioso, partilha de bens, alteração de nome<br>
+                - Guarda e convivência de filhos: guarda unilateral ou compartilhada, visitas<br>
+                - Pensão alimentícia: fixação, revisão, exoneração e execução judicial
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="w-80 h-96 perspective">
+          <div class="relative w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180">
+            <div class="absolute w-full h-full backface-hidden rounded-lg overflow-hidden shadow-lg bg-cover bg-center"
+                 style="background-image: url('/assets/bg-tributario.jpeg');">
+              <div class="absolute bottom-0 w-full bg-slate-950 bg-opacity-70 text-white text-center p-4">
+                <h2 class="text-2xl font-bold opacity-70">Direito Tributário</h2>
+              </div>
+            </div>
+            <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-950 opacity-70 rounded-lg flex items-center justify-center p-6 text-white text-sm text-left overflow-auto">
+              <p>
+                - Recuperação de crédito tributário<br>
+                - IR de aposentados com doença grave<br>
+                - Contribuições previdenciárias acima do teto do INSS
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="w-80 h-96 perspective">
+          <div class="relative w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180">
+            <div class="absolute w-full h-full backface-hidden rounded-lg overflow-hidden shadow-lg bg-cover bg-center"
+                 style="background-image: url('/assets/bg-civil.png');">
+              <div class="absolute bottom-0 w-full bg-black bg-opacity-25 text-white text-center p-4">
+                <h2 class="text-2xl font-bold opacity-70">Direito Civil</h2>
+              </div>
+            </div>
+            <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-950 opacity-70 rounded-lg flex items-center justify-center p-6 text-white text-sm text-left overflow-auto">
+              <p>
+                - Ações indenizatórias por negativação indevida<br>
+                - Contratos de compra, locação e serviços<br>
+                - Notificações extrajudiciais
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- CARD 5 -->
+        <div class="w-80 h-96 perspective">
+          <div class="relative w-full h-full transition-transform duration-700 transform-style-preserve-3d hover:rotate-y-180">
+            <div class="absolute w-full h-full backface-hidden rounded-lg overflow-hidden shadow-lg bg-cover bg-center"
+                 style="background-image: url('/assets/bg-consumidor.jpeg');">
+              <div class="absolute bottom-0 w-full bg-black bg-opacity-70 text-white text-center p-4">
+                <h2 class="text-2xl font-bold opacity-70">Direito do Consumidor</h2>
+              </div>
+            </div>
+            <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-slate-950 opacity-70 rounded-lg flex items-center justify-center p-6 text-white text-sm text-left overflow-auto">
+              <p>
+                - Produtos com defeito ou vício<br>
+                - Falha na prestação de serviços
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Texto final -->
+      <p class="text-3xl text-white max-w-5xl mx-auto">
+        A Becker&Vieira Advogados é referência em conduzir casos com profissionalismo, ética e comprometimento,
+        buscando sempre a melhor solução jurídica para cada cliente.
+      </p>
+
+    </section>
+
+  </div>
+</div>
+
+ <!--Fim area de atuação-->
+<!-- Início Profissionais -->
+<div id="profissionais" class="bg-slate-800 flex flex-col items-center justify-center px-4 pt-40 pb-36 sm:px-8 sm:pt-36 sm:pb-40 lg:px-28 lg:pt-44 lg:pb-52 scroll-mt-28">
+  
+  <h1 class="text-white text-2xl sm:text-3xl lg:text-4xl font-bold text-center mb-16 sm:mb-20 lg:mb-18">Profissionais</h1>
+
+  <div class="flex flex-col sm:flex-row sm:flex-wrap sm:justify-center gap-y-10 sm:gap-x-16 lg:gap-x-48">
+
+    <!-- Card Matheus -->
+    <div class="flex flex-col items-center w-full sm:w-[600px] text-center space-y-6">
+      <div class="w-full aspect-[3/4] overflow-hidden rounded-lg shadow-lg">
+        <img src="./assets/vieira.jpg" alt="Vieira" class="w-full h-full object-cover object-top">
+      </div>
+      <div>
+        <h1 class="text-white text-xl sm:text-2xl lg:text-3xl mb-1">Matheus Vieira</h1>
+        <h3 class="text-white text-base sm:text-lg mb-4">69.060 | OAB/SC</h3>
+        <p class="text-white text-justify text-sm sm:text-base mb-6">
+          Matheus Vieira (OAB/SC 69.060) é advogado com sólida formação e experiência,
+          especializado em Direito Civil, Direito Negocial, Imobiliário e com atuação em Direito Tributário.
+          Reconhecido por seu atendimento personalizado, ético e estratégico, busca compreender a fundo as necessidades de cada cliente.
+          Com uma abordagem proativa e foco em soluções eficazes, atua com seriedade tanto na consultoria jurídica quanto no contencioso e na mediação.
+        </p>
+        <div class="flex justify-center gap-4 flex-wrap">
+          <a href="https://wa.me/5548998261787?text=Ol%C3%A1%2C%20Dr.%20Matheus.%20Encontrei%20seu%20site%20e%20me%20interessei%20pelos%20servi%C3%A7os%20jur%C3%ADdicos.%20Poderia%20me%20ajudar%20com%20uma%20orienta%C3%A7%C3%A3o%3F%0A%0A" target="_blank"
+            class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+            WhatsApp
+          </a>
+          <a href="https://www.instagram.com/matheusvieira.adv" target="_blank"
+            class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card Roberta -->
+    <div class="flex flex-col items-center w-full sm:w-[600px] text-center space-y-6">
+      <div class="w-full aspect-[3/4] overflow-hidden rounded-lg shadow-lg">
+        <img src="./assets/roberta.jpg" alt="Roberta" class="w-full h-full object-cover object-top">
+      </div>
+      <div>
+        <h1 class="text-white text-xl sm:text-2xl lg:text-3xl mb-1">Roberta Becker</h1>
+        <h3 class="text-white text-base sm:text-lg mb-4">70.600 | OAB/SC</h3>
+        <p class="text-white text-justify text-sm sm:text-base mb-6">
+          Roberta Falcão Becker (OAB/SC 70.600) é advogada com atuação destacada na área do Direito Penal,
+          especialmente na defesa criminal em inquéritos e processos judiciais, abrangendo desde a fase investigativa até os tribunais.
+          Possui experiência no acompanhamento de audiências de custódia, pedidos de liberdade, habeas corpus e recursos.
+          É membra da Comissão de Direito Penal e Assuntos Prisionais da OAB/SC, o que reforça seu compromisso com a prática ética e o aprimoramento constante na área.
+          Além disso, também atua no Direito de Família, prestando assessoria em ações de guarda, pensão alimentícia, direito de convivência, divórcio e partilha de bens,
+          com uma abordagem sensível e estratégica para cada caso.
+        </p>
+        <div class="flex justify-center gap-4 flex-wrap">
+          <a href="https://wa.me/5548996715942?text=Ol%C3%A1!%20Vi%20o%20site%20da%20Dra.%20Roberta%20e%20gostaria%20de%20conversar.%20Pode%20ser%20por%20aqui%3F" target="_blank"
+            class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+            WhatsApp
+          </a>
+          <a href="https://www.instagram.com/robertabeckeradv" target="_blank"
+            class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-lg shadow-lg transform hover:scale-105 transition duration-300">
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- Fim Profissionais -->
+
+
+
+
+<!--Inicio Contato-->
+<!-- Início Contato -->
+<div class="relative" id="faleconosco">
+  
+  <!-- Imagem de fundo com opacidade -->
+  <div class="absolute inset-0 bg-home2 bg-cover bg-center opacity-65"></div>
+
+  <!-- Conteúdo sobre a imagem -->
+  <div class="relative z-10 p-12">
+    <div class="flex flex-col lg:flex-row justify-center gap-10 max-w-7xl mx-auto">
+
+      <!-- Bloco de texto -->
+      <div class="lg:w-1/2 p-11 text-white">
+        <h1 class="text-6xl mb-10">Entre em contato com um advogado agora mesmo</h1>
+
+        <div class="mb-6">
+          <h3 class="text-3xl font-semibold">📍 Endereço</h3>
+          <p>Rua Esteves Júnior, 50, Centro, Florianópolis/SC, - Edifício Top Tower, sala 308</p>
+        </div>
+
+        <div class="mb-6">
+          <h3 class="text-3xl font-semibold">📞 Telefones</h3>
+          <p>(48) 98827-6805</p>
+          <p>(48) 99671-5942</p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-semibold">🕒 Atendimento de segunda a sexta-feira.</h3>
+          <p>09:00 às 18:00</p>
+        </div>
+      </div>
+
+      <!-- Bloco do mapa + formulário -->
+      <div class="bg-white text-black p-8 rounded-lg shadow-lg space-y-8 lg:w-1/2" id="formulario">
+
+        <!-- Mapa -->
+        <div class="w-full h-72 rounded-lg overflow-hidden">
+  <iframe 
+    class="w-full h-full"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3574.645342492953!2d-48.554848!3d-27.5940694!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9527395c347eccf5%3A0xc749ae11223d0060!2sEdificio%20Top%20Tower!5e0!3m2!1spt-BR!2sbr!4v1687612345678!5m2!1spt-BR!2sbr"
+    style="border:0;" 
+    allowfullscreen="" 
+    loading="lazy" 
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+        <!-- Formulário -->
+     <form class="space-y-6" id="formContato">
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+    <input id="nome" type="text" placeholder="Nome*" class="w-full p-3 rounded border border-gray-300" required>
+    <input id="telefone" type="tel" placeholder="Telefone*" class="w-full p-3 rounded border border-gray-300" required>
+  </div>
+  <div class="grid grid-cols-1 gap-6">
+    <input id="email" type="email" placeholder="Email" class="w-full p-3 rounded border border-gray-300" required>
+  </div>
+  <div>
+    <textarea id="descricao" placeholder="Descrição" rows="5" class="w-full p-3 rounded border border-gray-300" required></textarea>
+  </div>
+  <div class="text-center">
+    <button id="btnEnviar" type="submit" class="border border-black px-6 py-2 rounded hover:bg-black hover:text-white transition">
+      Enviar
+    </button>
+  </div>
+</form>
+      </div>
+      <!-- Fim do formulário -->
+
+    </div>
+  </div>
+</div>
+<!-- Fim Contato -->
+
+<!--Fim contato-->
+
+<!-- Inicio rodapé-->
+
+<div class="bg-slate-900 text-white p-5">
+
+  <!-- Container principal -->
+  <div class="flex flex-wrap justify-center items-start gap-16 max-w-7xl mx-auto">
+
+    <!-- Logo -->
+    <div class="flex flex-col items-center space-y-4">
+      <img src="./assets/logo3.png" alt="logo" class="h-40 w-40 hover:scale-110 duration-200">
+    </div>
+
+    <!-- Menu -->
+    <div class="flex flex-col space-y-4">
+      <h3 class="text-2xl font-semibold">Menu:</h3>
+      <nav class="flex flex-col space-y-2 text-lg font-medium">
+        <a href="#sobre" class="hover:underline">Sobre</a>
+        <a href="#areadeatuacao" class="hover:underline">Área de atuação</a>
+        <a href="#profissionais" class="hover:underline">Profissionais</a>
+        <a href="#faleconosco" class="hover:underline">Fale conosco</a>
+      </nav>
+    </div>
+
+    <!-- Endereço -->
+    <div class="flex flex-col space-y-2 max-w-xs">
+      <h3 class="text-2xl font-semibold flex items-center gap-2">
+        <i class="fas fa-map-marker-alt text-red-500"></i> Endereço
+      </h3>
+      <p>Rua Esteves Júnior, 50, Centro, Florianópolis/SC – Edifício Top Tower, sala 308</p>
+    </div>
+
+    <!-- Contato -->
+    <div class="flex flex-col space-y-2">
+      <h3 class="text-2xl font-semibold flex items-center gap-2">
+        <i class="fas fa-phone-alt text-green-500"></i> Contato
+      </h3>
+      <a href="tel:+5548988276805" class="hover:text-green-400">(48) 98827-6805</a>
+      <a href="tel:+5548996715942" class="hover:text-green-400">(48) 99671-5942</a>
+    </div>
+
+    <!-- Redes Sociais -->
+    <div class="flex flex-col items-center space-y-4 text-2xl">
+      <h3 class="text-xl font-semibold">Redes Sociais</h3>
+      <div class="flex gap-4">
+        <a href="#" id="linkZapRoberta" aria-label="WhatsApp" class="hover:text-green-500">
+  <i class="fab fa-whatsapp"></i>
+</a>
+        <a href="https://www.instagram.com/robertabeckeradv?igsh=ZGk5dHlodnRoOHhq" aria-label="Instagram" class="hover:text-pink-500">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Rodapé -->
+  <div class="mt-12 flex justify-center items-center gap-6 text-sm flex-wrap text-center">
+    <p>© Becker&Vieira Advogados, todos os direitos reservados</p>
+    <p>Desenvolvido por: Gardtech</p>
+  </div>
+
+</div>
+
+
+
+
+
+</body>
+</html>
+
